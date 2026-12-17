@@ -92,7 +92,37 @@ Conditions : 200kV,  200usec pixel time. Various camera lengths.
 ### Arina
 
 ### Clearview
+Date : 2026/12/16
+Sample: Evaporated Aluminum grid from EMS
+Camera : ClearView
+Conditions: 80kV, 4096x4096 scans
+Column Settings : Spot 7, Angle 1
 
+Camera lengths from 60mm - 200 mm were calibrated on 1/4 detector. 
+| Displayed Camera Length (mm) |  Real Camera Length (m) |  Full Camera FOV (A$^{-1}$) |
+| --- | --- | --- |
+| 60 | None | None |
+| 80 | 76.6495 | 4.7987 * 4 |
+| 100 | 97.4063 | 3.7761 *4 |
+| 120 | 122.671 | 2.9984 * 4|
+| 150 | 157.811 | 2.3307 * 4|
+| 200 | 204.849 | 1.7955 * 4 |
+| 250 | 269.541 | 5.4584 |
+| 300 | 328.725 | 4.4757 |
+| 400 | 452.537 | 3.25114 |
+| 500| 563.003 | 2.61323 |
+
+
+I realized that I was at Angle 1, but in Mag mode, my mag was low. So I redid calibrations at Mag of 300kx, which should be a parallel beam. 
+| Displayed Camera Length (mm) |  Real Camera Length (m) |  Full Camera FOV (A$^{-1}$) |
+| --- | --- | --- |
+| 500 | 569.802 | 2.58205 |
+| 400 | 447.457 | 3.28805 |
+| 300 | 334.783 | 4.3947 |
+| 500 | 569.802 | 2.58205 |
+| 250 | 268.156 | 5.4866 |
+| 200 | 212.254 | 6.9316 |
+| 150 | 161.639 | 9.1021 |
 
 ## STEM Real Space 80kV
 

@@ -10,7 +10,7 @@ Follow the procedure based on the specific holder you are using. First you will 
 3. Place your sample in the cup, and swivel the copper clamp back on top of the sample. 
 4. Tighten the screws using a flat head mini screwdriver to secure the sample in place up to finger tight. Do not over tighten. 
 5. Load the cartridge back into the holder by lifting the spring loaded "alligator clip" while simultaneously inserting the cartridge into the mouth of the clip. You can use a gloved hand to lift and position the cartridge. There is a small pin inside the alligator clip, which should go through the hole in the cartridge.
-6. Check under an optical microscope to see if the sample is secure, and the cartridge is completely flat. 
+6. Check under an optical microscope to see if the sample is secure, and the cartridge is completely flat. Tilt the sample under the optical microscope and gently tap the holder to ensure the sample does not fall out of the holder. 
 7. Check for fibers on the o-rings under the optical microscope. 
 
 ## Loading Samples into Double Tilt EDS Holder
@@ -52,7 +52,7 @@ This holder needs special care-- samples can be loaded using the special tools w
 Before any sample exchange make sure the following are true:
 1. Stage is in neutral position. 
 2. Beam valves are closed. 
-3. EDS detectors are retracted.
+3. EDS detectors are retracted or in S-Change position. This can be checked by bringing up the SDD1 and SDD2 Operation Panels using either the icons on the desktop or two icons in the bottom right icon tray of MS Windows. 
 4. Objective (HC) aperture is retracted. 
 5. Dectris Arina is retracted AND the high voltage on the sensor is turned off. The lighning bolt icon in the TVIPS software should show the word "Off" under the lightning bolt. 
 6. ClearView Camera is retracted.
@@ -97,7 +97,7 @@ The specporter is designed to load the TEM holder into the column by moving the 
 5. This should load the holder automatically.
 
 # Retracting a TEM holder
-![Schematic for TEM rod retraction](./images/tem_retraction.png)
+![Schematic for TEM rod retraction](../images/tem_retraction.png)
 
 ## Retracting a TEM holder manually
 ### Precautions 
